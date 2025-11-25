@@ -23,7 +23,7 @@ curl --location 'http://localhost/wordpress/wp-json/custom/v1/create-post' \
 ```
 
 =====================================================
-
+# function.php
 
 ```
 // Base64URL encode/decode for JWT compatibility
@@ -164,9 +164,6 @@ function validate_bearer_token(WP_REST_Request $request)
 curl --location 'http://localhost/wordpress/wp-json/custom/v1/protected' \
 --header 'Content-Type: application/json' \
 --header 'Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyX2lkIjoxLCJpYXQiOjE3NjQwMDc3OTIsImV4cCI6MTc2NDAxMTM5Mn0.tkFl8jI7tIOEOsxf5NQzuhu7uE5-F0KLFCa6VYzTmDI'
-
-
-
 
 */
 function custom_protected_route()
